@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>for my ruru</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Trebuchet MS', sans-serif;
+      background: linear-gradient(to bottom right, #ffd6e7, #fff0f5, #ffffff);
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 30px 0;
+      overflow-y: auto;
+    }
+
+    .card {
+      margin: 20px 0;
+      background: rgba(255,255,255,0.92);
+      padding: 40px;
+      border-radius: 35px;
+      max-width: 700px;
+      width: 90%;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      border: 2px solid #ffc1d6;
+    }
+
+    h1 {
+      color: #ff5f92;
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      color: #666;
+      font-size: 22px;
+      line-height: 1.7;
+    }
+
+    button {
+      margin-top: 30px;
+      border: none;
+      background: #ff7ca8;
+      color: white;
+      padding: 16px 32px;
+      font-size: 22px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background: #ff5f92;
+    }
+
+    #page2, #page3, #page4 {
+      display: none;
+    }
+
+    #page1, #page2, #page3, #page4 {
+      margin-top: 40px;
+      margin-bottom: 40px;
+    }
+
+    .small-box {
+      background: #fff3f8;
+      border: 2px solid #ffd1e1;
+      border-radius: 25px;
+      padding: 20px;
+      margin-top: 25px;
+      text-align: left;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    #noBtn {
+      background: #ddd;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" id="page1">
+    <div style="font-size:60px;">🩷✨</div>
+    <h1>heyyy myy sweet<br>and precious ruru</h1>
+    <p>i made something for you... please read it till the end 🥺</p>
+    <button onclick="showPage(2)">open it 💌</button>
+  </div>
+
+  <div class="card" id="page2">
+    <div style="font-size:50px;">🐻‍❄️🤍🐻</div>
+    <h1 style="font-size:42px;">to my favorite boy</h1>
+    <p>i know you’re hurt like a lot and honestly if i were you ruru, id be hurt too.</p>
+    <p>when you couldn’t text me cuz you told me phone rakhne bola mummy ne so i thought you wouldnt get it back so i went off and i started playing roblox with him and the call ended up lasting way too long which it shouldnt have and i accept it baccha, i should have told you immediately instead of waiting for the right time to tell you, and ik i fucked up there very badly and i regret it this is gon be like my most regretted thing, i wont let this happen ever again😭🫶 i literally got a panic attack cuz of it but its oky if its for u then ill go through it but</p>
+    <p>then today i panicked again. i wanted to send your friend the screenshots so you’d feel better, and when i realized i didn’t have them, i saved the ones you sent me and pretended they were mine.</p>
+    <p>none of that was okay. you didn’t deserve to be lied to, especially by me, tbh baby i don't deserve you fr, you're a gem and im just a rusty stone😭 i really hope we go back to how we were. 🫂🥹</p>
+
+    <div class="small-box">
+      <p>🩷 nothing happened between me and him.</p>
+      <p>🩷 i never liked him like that.</p>
+      <p>🩷 i lied because i was scared of losing you, not because there was more to hide.</p>
+      <p>🩷 you are still my favorite person, always.</p>
+    </div>
+
+    <p>i know trust doesn’t come back because of one apology or one cute website. but i promise i’ll do better.</p>
+
+    <button onclick="showPage(3)">one more thing...</button>
+  </div>
+
+  <div class="card" id="page3">
+    <div style="font-size:50px;">🥺🩷</div>
+    <h1>forgive me my ruru?</h1>
+    <p>i miss you. i miss talking to you. i miss being your girl without this hurt between us.</p>
+
+    <div class="buttons">
+      <button onclick="showPage(4)">yes 🩷</button>
+      <button id="noBtn" onmouseover="hideNo()">no</button>
+    </div>
+  </div>
+
+  <div class="card" id="page4">
+    <div style="font-size:60px;">🎀🩷✨</div>
+    <h1>yayayayya i loves u so muchhh</h1>
+    <p>thank you for forgiving me my precious ruru 🥺🤍 i'll ever never let it happen again 🥹🫶</p>
+  </div>
+
+  <script>
+    function showPage(pageNumber) {
+      document.getElementById('page1').style.display = 'none';
+      document.getElementById('page2').style.display = 'none';
+      document.getElementById('page3').style.display = 'none';
+      document.getElementById('page4').style.display = 'none';
+      document.getElementById('page' + pageNumber).style.display = 'block';
+    }
+
+    function hideNo() {
+      document.getElementById('noBtn').style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>
